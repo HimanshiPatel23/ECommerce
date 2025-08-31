@@ -1,0 +1,14 @@
+spring.datasource.url=jdbc:mysql://localhost:3306/ecommerce_db
+
+spring.datasource.username=root
+
+spring.datasource.password=bhopal
+
+spring.jpa.hibernate.ddl-auto=update
+
+spring.jpa.show-sql=true
+
+spring.thymeleaf.cache=false
+
+server.port=8090
+
